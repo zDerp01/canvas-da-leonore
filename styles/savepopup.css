@@ -1,0 +1,75 @@
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    z-index: 1000;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.modal p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #9888c0;
+    border: 2px #9888c0 solid;
+    border-radius: 5px;
+    text-align: center;
+    padding: 6px;
+    margin: 0;
+}
+
+.modal input {
+    border: 2px #9888c0 solid;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 16px; /* evita que o iPhone faça zoom automático ao clicar no input */
+}
+
+.modal-buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    column-gap: 10px;
+}
+
+.modal button {
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #c6b7ee;
+    color: #ffffff;
+    border: 2px #9888c0 solid;
+    border-radius: 5px;
+    text-align: center;
+    flex: 1;
+    cursor: pointer;
+    padding: 8px 0;
+    transition: 0.3s transform, 0.3s opacity;
+}
+
+.modal button:hover {
+    transform: scale(1.05);
+    opacity: 0.85;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 320px;
+}
+
+#nome {
+    min-height: 44px;
+    padding: 8px;
+}
