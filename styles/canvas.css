@@ -53,7 +53,8 @@
 }
 
 .toolbar #pencil:focus,
-.toolbar #eraser:focus {
+.toolbar #eraser:focus,
+.toolbar #bucket:focus {
     background-color: #b99bdc;
     outline: 2px solid #836483;
 }
